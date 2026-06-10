@@ -1,0 +1,47 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.conteiner {
+    width: 1000px;
+    margin: 0 auto;
+}
+
+.head .row .pragraph {
+    text-align: center;
+    padding: 30px;
+}
+
+.head .row .pragraph {
+    width: 600px;
+    margin: 0 auto;
+}
+
+.main .row {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    column-gap: 30px;
+    row-gap: 20px;
+
+}
+
+.main .row .card {
+    text-align: center;
+    padding: 10px;
+    background-color: white;
+    border-radius: 10px;
+    border:1px solid rgba(233, 225, 225, 0.692);
+    
+}
+.main .row .card  i {
+    color: blueviolet;
+    
+    font-size: 40px;
+}
+
+.main .row .card i,h3,p {
+    
+    margin: 10px;
+}
